@@ -1,5 +1,7 @@
 <a href="#Network error message is displayed">to anchor</a>  
 <a href="#span">to span</a>  
+<a href=#div">to div</a>  
+
 
 a
 fasd
@@ -76,6 +78,7 @@ df
 asdf
 a
 
+<a id="div">div text</a>  
 f
 as
 f
