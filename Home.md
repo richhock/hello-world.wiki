@@ -1,4 +1,4 @@
-<a href="#anchor">to anchor</a>  
+<a href="#Network error message is displayed">to anchor</a>  
 <a href="#span">to span</a>  
 
 a
@@ -26,7 +26,7 @@ f
 asd
 fa
 
-<a id="anchor">anchor text></a>
+<a id="Network error message is displayed">anchor text</a>
 asdf
 ad
 fa
