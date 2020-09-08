@@ -3,7 +3,6 @@
 <a href="#div">to div</a>  
 See [Fred_Link].
 
-[Fred_Link]: #fred
 
 
 a
@@ -243,3 +242,4 @@ g
 
 g
 g
+[Fred_Link]: #fred
