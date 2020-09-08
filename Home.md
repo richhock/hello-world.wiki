@@ -1,3 +1,5 @@
+[Fred_Link]: #fred
+
 <a href="#Network error message is displayed">to anchor</a>  
 <a href="#span">to span</a>  
 <a href="#div">to div</a>  
@@ -242,4 +244,3 @@ g
 
 g
 g
-[Fred_Link]: #fred
