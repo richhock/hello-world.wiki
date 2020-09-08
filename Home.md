@@ -1,6 +1,9 @@
 <a href="#Network error message is displayed">to anchor</a>  
 <a href="#span">to span</a>  
 <a href="#div">to div</a>  
+See [Fred_Link].
+
+[Fred_Link]: #introduction
 
 
 a
@@ -121,7 +124,7 @@ a
 sdf
 
 fa
-
+<a id="fred">fred was here</a>
 asd
 f
 asd
